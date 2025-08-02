@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@_c000_.1 | Ghibli Mahakal Vibe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Kiwi Maru', serif;
+      background: linear-gradient(to top, #0d0d0d, #3a3a3a);
+      color: #fff;
+      overflow-x: hidden;
+    }
+    header {
+      background: url('https://i.imgur.com/j0Z0x0u.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+    }
+    .profile-pic {
+      position: relative;
+      z-index: 1;
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 5px solid #ff3cac;
+      background: url('https://i.imgur.com/mYpQXKj.jpg') center/cover no-repeat;
+      box-shadow: 0 0 20px #ff3cac;
+    }
+    .username {
+      text-align: center;
+      font-size: 2rem;
+      margin-top: 10px;
+    }
+    .bio {
+      text-align: center;
+      font-size: 1rem;
+      margin: 0 20px;
+      line-height: 1.5;
+    }
+    .highlights {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .highlight {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      border: 3px solid #fff;
+      background: url('https://i.imgur.com/fB8cwWM.png') center/cover no-repeat;
+      animation: pulse 2s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(255, 255, 255, 0.7);
+      }
+      50% {
+        box-shadow: 0 0 0 15px rgba(255, 255, 255, 0);
+      }
+    }
+    .music-player {
+      text-align: center;
+      margin-top: 30px;
+    }
+    .music-player audio {
+      width: 80%;
+      max-width: 400px;
+      border-radius: 10px;
+      outline: none;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="profile-pic"></div>
+  </header>  <div class="username">_c000_.1</div>
+  <div class="bio">
+    🚩  MUMBAIKAR<br />
+    🙏 MAHAKAL KA BHAKT HU 🤞🙌<br />
+    हर हर महादेव ओंओ७
+  </div>  <div class="highlights">
+    <div class="highlight" title="BFF 🤝"></div>
+    <div class="highlight" title="Attitude 👀"></div>
+    <div class="highlight" title="Part 2 End"></div>
+  </div>  <div class="music-player">
+    <p>Currently vibing to:</p>
+    <audio controls>
+      <source src="https://cdn.pixabay.com/download/audio/2022/10/26/audio_63bbd9de9c.mp3" type="audio/mp3">
+      Your browser does not support the audio element.
+    </audio>
+  </div>
+</body>
+</html>
